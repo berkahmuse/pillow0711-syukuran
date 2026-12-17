@@ -6,23 +6,6 @@
 
 Bounty: https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078
 
-Entry for the make.fun competition
-`u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078`
-by @syukuran.
+One funny line from the pillow's point of view: it unionized at 3 a.m. over being punched, folded, and flipped cold, and the sleeper's head refused to leave the bargaining table. Running `python3 main.py` deterministically writes the single entry line plus a newline to `/output/entry.txt` (override the directory with `OUTPUT_DIR`).
 
-`main.py` writes one English line (148 characters) to `/output/entry.txt`:
-the pillow defending itself for making its owner late. The angle is a
-labour grievance — the pillow unionized at 3 a.m. over being punched,
-folded, and flipped to the cold side, and the owner's head refused to
-leave the bargaining table.
-
-`OUTPUT_DIR` overrides the output directory for local testing. The text is
-validated (1–160 characters, exactly one non-empty line) before writing,
-and repeated runs are byte-identical. See `DUEL.md` for the candidate
-field and the internal duel log.
-
-Run it with:
-
-```sh
-python3 main.py
-```
+Anchor: 2026-12-17T02:25:11Z u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078
